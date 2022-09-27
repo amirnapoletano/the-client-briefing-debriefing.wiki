@@ -16,5 +16,6 @@ Tot zover alle beknopte informatie over het project.
 We hopen je hiermee voldoende te hebben geïnformeerd.
  Neem gerust contact op bij overige vragen. 
 Met vriendelijke groet,Squad C
+
 Amir Amerian   Stefan van der Kort
 Siem Postmus   Tristan de Muijnck
