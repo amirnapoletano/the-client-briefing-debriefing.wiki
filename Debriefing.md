@@ -1,47 +1,37 @@
-Vervoerregio Amsterdam
-T.a.v. Willeke Passmore
-Jodenbreestraat 25
-1011 NH Amsterdam
-Nederland
+## Debriefing
 
+**Belangrijke informatie**
 
-Amsterdam, 26 september 2022
+Deze opdracht is voor de opleiding CMD van de HvA. Het project zelf heet Platform Grote Thema’s. Op 25 september 2023 heeft er een briefing plaatsgevonden. Hieronder de samenvatting van deze briefing.
+Het groepje bestaat uit Amir Amerian, Tristan de Muijnck en Demi van der Maarl. Ons contactpersoon voor dit project is Irene Kamp. Al het contact gaat via de aangemaakte groep op Teams. De eerste oplevering zal op 12 oktober 2023 plaatsvinden.
 
-Onderwerp: debriefing sprint 2: “Ontwerp en bouw een tool die helpt bij het verbeteren van digitale toegankelijkheid van de website van Vervoerregio Amsterdam en partners.“
+**Achtergrondinformatie**
 
-Geachte Willeke Passmore,
-Hartelijk dank voor jouw aanvraag voor onze dienst. Het is ons een genoegen om u de volgende informatie te mogen aanbieden voor het maken en leveren van het volgende product:
+CMD is een ontwerpopleiding waar technologie, design en onderzoek samenkomen. Het doel van de opleiding is om verantwoordelijke studenten op te leiden die bewust zijn over verschillende maatschappelijke thema’s. Het kan een uitdaging zijn om les te geven over lastige thema’s. Daarom biedt CMD werkvormen voor docenten aan. De werkvormen zijn video’s met instructies waarbij docenten oefeningen aanbieden om moeilijke onderwerpen te bespreken in de klas. 
 
-Uitdaging
-Vervoerregio Amsterdam wil een toegankelijkheids tool om minder toegankelijke websites van vervoersorganisaties te verbeteren.
+**Opdrachtomschrijving en aanleiding**
 
-Achtergrond
-De Vervoerregio Amsterdam is een bestuurlijk samenwerkingsverband van 14 gemeenten in de regio Amsterdam en heeft een aantal (wettelijke) regionale verkeer- en vervoertaken.Daarnaast is de Vervoerregio verantwoordelijk voor het realiseren en verbeteren van de infrastructuur voor auto, OV en fiets.
-De mobiliteitsopgaven in de Amsterdamse regio veranderen de komende jaren ingrijpend met de groei van het aantal inwoners, arbeidsplaatsen en bezoekers. Het complexe regionale verkeer- en vervoersysteem moet daarop aansluiten en verder worden versterkt.
+CMD wil een pagina waarop docenten ook zelf werkvormen kunnen uploaden (eventueel met een login systeem) om het doodbloeden van de website te voorkomen. 
+Op het moment is er een statische pagina waar een paar werkvormen op staan. De uitdaging van de pagina is dat het op het moment niet veel wordt gebruikt. Dit komt voornamelijk omdat er weinig video’s op staan en niemand er nieuwe video’s bij kunnen plaatsen. Om de website weer nieuw leven in te blazen, is er aan ons gevraagd of we een functie kunnen toevoegen zodat docenten ook zelf werkvormen kunnen uploaden.
+De aanleiding van dit project is dat er binnen de opleiding al aandacht wordt besteed aan Duurzaamheid, Diversiteit en Digitalisering (oftewel de 3D’s). Veel docenten willen aan de slag met de 3D’s in hun onderwijs, maar zijn nog opzoek naar een manier om die “moeilijke” thema’s bespreekbaar en toepasbaar te maken in lessen en tijdens projecten. 
 
-Aanleiding
-In 2025 wordt er nieuwe wetgeving ingevoerd wat betreft toegankelijkheid op websites. De EAA stelt dat alle producten die vanaf juni 2025 gepubliceerd worden, moeten voldoen aan de toegankelijkheidsrichtlijnen.
+**Oplevering**
 
-Op dit moment is er nog niet een toegankelijke en snelle manier om te checken of een site voldoet aan deze richtlijnen. Dit zorgt ervoor dat bedrijven nalatig zijn in het toegankelijk maken van hun website of het simpelweg niet voor elkaar krijgen.
+Op 23 december leveren wij een toegankelijke pagina op waarop docenten werkvormen kunnen bekijken. Daarnaast kunnen ze via de zoekbalk ook werkvormen vinden. Verder kunnen docenten zelf werkvormen met een beschrijving erbij uploaden. De pagina wordt simpel en overzichtelijk zodat de gebruiker snel kan vinden waar diegene naar opzoek is. Voor het design houden we de huisstijl van de HvA aan. 
 
-Doelstelling
-Ontwerp en bouw een website die helpt bij het verbeteren van digitale toegankelijkheid van de websites en apps van vervoerregio Amsterdam en de verbonden partners.
+**Randvoorwaarden**
 
-Oplevering
-Een tool voor het checken van toegankelijkheid op een website. De doelgroepen van dit project zijn de vervoersorganisaties die hun website aan willen passen met behulp van de gemaakte tool en de gebruikers van de met de tool aangepaste websites.
+Mocht er genoeg tijd zijn dan zouden we nog een functie kunnen toevoegen waarmee de gebruiker werkvormen als favoriet kan markeren. Daarnaast zouden we nog een knop willen toevoegen waarmee docenten de werkvormen met elkaar kunnen delen.
 
-Randvoorwaarden
-Zoals afgesproken zal eenmaal per week een e-mail worden verstuurd namens onze groep om zo het verkeer overzichtelijk te houden.
-Ook wordt verwacht dat het product volledig in het Nederlands word opgeleverd en niet in het Engels wat een inclusiever effect zou hebben.
+**Doelgroep**
 
-Gebruikers van het eindresultaat
-De doelgroepen van dit project zijn de vervoersorganisaties die hun website aan willen passen met behulp van de gemaakte tool en de gebruikers van de met de tool aangepaste websites. Tot zover alle beknopte informatie over het project. We hopen je hiermee voldoende te hebben geïnformeerd. Neem gerust contact op bij overige vragen.
+De doelgroep van dit platform zijn voornamelijk docenten van HvA (en eventueel docenten van andere scholen). Docenten krijgen via de website concrete inspiratie om moeilijke thema’s in hun lessen en projecten te verwerken. 
 
-Met vriendelijke groet,
+**Gemaakte afspraken**
 
-Squad C
+•	23 december wordt het platform opgeleverd
 
-Amir Amerian
-Stefan van der Kort
-Siem Postmus
-Tristan de Muijnck
+•	Er wordt gecommuniceerd via teams
+
+•	12 oktober 2023 10.00 op locatie bij CMD de eerste oplevering.
+
